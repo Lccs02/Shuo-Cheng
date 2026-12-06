@@ -52,7 +52,7 @@ describe("content integrity", () => {
       }),
     );
     expect(awards.filter((item) => item.type === "research")).toHaveLength(1);
-    expect(awards.filter((item) => item.type === "competition")).toHaveLength(4);
+    expect(awards.filter((item) => item.type === "competition")).toHaveLength(5);
     expect(awards).toContainEqual(
       expect.objectContaining({
         nameZh: "浙江省数学建模竞赛",
